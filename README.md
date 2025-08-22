@@ -101,7 +101,7 @@ reputation-oracle/
 ```
 ## Contract Address
 
-**Testnet**: `STRC71KX2KEPGDEADDGKZEH8JB7324AMRNCRWTV0.reputations` (To be deployed)
+**Testnet**: `STRC71KX2KEPGDEADDGKZEH8JB7324AMRNCRWTV0.reputations`
 
 ## Screenshots
 
